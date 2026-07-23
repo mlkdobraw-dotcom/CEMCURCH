@@ -1,0 +1,353 @@
+<!--
+  ============================================================
+  CEM — Comunidade Evangélica Missionária
+  ============================================================
+  Arquivos do projeto:
+    index.html   → esta página (estrutura e conteúdo)
+    css/style.css → cores, tipografia, layout, animações
+    js/script.js  → menu mobile, navbar ao rolar, animações
+    assets/       → logos (logo-white.png / logo-dark.png)
+
+  Índice desta página (use Ctrl+F para pular direto):
+    [1] NAVBAR
+    [2] HERO
+    [3] SOBRE
+    [4] CULTOS
+    [5] CÉLULAS
+    [6] JOVENS & KIDS
+    [7] YAKISSOBA
+    [8] FOOTER
+
+  Pontos marcados com "EDITAR:" são conteúdos de exemplo/placeholder
+  (horários, endereços, redes sociais) para atualizar quando os
+  dados definitivos estiverem disponíveis.
+  ============================================================
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEM — Comunidade Evangélica Missionária</title>
+<meta name="description" content="Comunidade Evangélica Missionária (CEM) — um lugar para pertencer, crescer e servir. Conheça nossos cultos, células e ministérios.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ [1] NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner container">
+    <a href="#topo" class="navbar__brand" aria-label="CEM — Início">
+      <img src="assets/LogoCEM-removebg-preview.png" alt="Logo CEM Church" class="navbar__logo">
+    </a>
+
+    <nav class="navbar__nav" id="navMenu">
+      <ul class="navbar__list">
+        <li><a href="#sobre" class="navbar__link">Sobre</a></li>
+        <li><a href="#cultos" class="navbar__link">Cultos</a></li>
+        <li><a href="#celulas" class="navbar__link">Células</a></li>
+        <li><a href="#jovens-kids" class="navbar__link">Jovens &amp; Kids</a></li>
+        <li><a href="#yakissoba" class="navbar__link">Yakissoba</a></li>
+        <li><a href="#contato" class="navbar__link navbar__link--cta">Contato</a></li>
+      </ul>
+    </nav>
+
+    <button class="navbar__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ [2] HERO ============ -->
+<section class="hero" id="topo">
+  <div class="hero__rings" aria-hidden="true">
+    <svg viewBox="0 0 800 800" class="hero__ring-svg">
+      <circle cx="400" cy="400" r="360" class="ring ring--a"/>
+      <circle cx="400" cy="400" r="300" class="ring ring--b"/>
+      <circle cx="330" cy="400" r="150" class="ring ring--c"/>
+      <circle cx="470" cy="400" r="150" class="ring ring--d"/>
+    </svg>
+  </div>
+
+  <div class="hero__content">
+    
+    <p class="hero__eyebrow reveal" data-reveal>Comunidade Evangélica Missionária</p>
+    <h1 class="hero__title reveal" data-reveal>Um lugar para <span>pertencer</span>, crescer e servir.</h1>
+    <p class="hero__subtitle reveal" data-reveal>Uma família de fé aberta para acolher você exatamente como você é.</p>
+    <a href="#sobre" class="btn btn--gold reveal" data-reveal>Conheça nossa igreja</a>
+  </div>
+
+  <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo">
+    <span class="hero__scroll-ring"></span>
+  </a>
+</section>
+
+<main>
+
+<!-- ============ [3] SOBRE ============ -->
+<section class="section section--about" id="sobre">
+  <div class="container about__grid">
+    <div class="about__text">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow__ring"></span>Quem somos</p>
+      <h2 class="section__title reveal" data-reveal>Uma comunidade para chamar de família</h2>
+      <p class="reveal" data-reveal>
+        A Comunidade Evangélica Missionária (CEM) é uma igreja que existe para acolher pessoas e apresentá-las
+        ao amor de Deus. Aqui, comunhão não é apenas uma palavra — é o que vivemos quando nos reunimos, oramos
+        e caminhamos juntos como família.
+      </p>
+      <p class="reveal" data-reveal>
+        Acreditamos no crescimento espiritual como um processo contínuo, sustentado pelo discipulado, pelo
+        estudo da Palavra e pelo cuidado uns com os outros. Mais do que um lugar para frequentar, queremos ser
+        uma comunidade onde cada pessoa encontra propósito, pertencimento e um chamado para servir.
+      </p>
+      <p class="reveal" data-reveal>
+        Nosso coração também está voltado para fora: cremos na missão como expressão prática do amor ao
+        próximo, levando esperança para dentro e para além dos muros da igreja.
+      </p>
+    </div>
+
+    <div class="about__visual reveal" data-reveal aria-hidden="true">
+      <div class="about__ring-frame">
+        <svg viewBox="0 0 400 400" class="about__ring-svg">
+          <circle cx="200" cy="200" r="180" class="ring ring--gold"/>
+          <circle cx="160" cy="200" r="90" class="ring ring--navy"/>
+          <circle cx="240" cy="200" r="90" class="ring ring--navy-soft"/>
+        </svg>
+        <img src="assets/LogoCEM-removebg-preview.png" alt="" class="about__ring-logo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ [4] CULTOS ============ -->
+<section class="section section--services" id="cultos">
+  <div class="container">
+    <p class="eyebrow eyebrow--center reveal" data-reveal><span class="eyebrow__ring"></span>Venha nos visitar</p>
+    <h2 class="section__title section__title--center reveal" data-reveal>Horários dos Cultos</h2>
+    <p class="section__lead reveal" data-reveal>Duas oportunidades por semana para buscar a Deus, aprender e viver em comunhão.</p>
+
+    <div class="services__grid">
+      <article class="service-card reveal" data-reveal>
+        <div class="service-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 6C15 6 8 14 8 24s7 18 16 18 16-8 16-18S33 6 24 6Z" stroke="currentColor" stroke-width="2"/><path d="M24 14v10l7 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <span class="service-card__tag">Meio de semana</span>
+        <h3>Culto de Quarta-feira</h3>
+        <p>Um momento de fortalecimento espiritual, dedicado ao estudo da Palavra, à oração e ao crescimento
+        pessoal na fé — ideal para renovar as forças no meio da semana.</p>
+        <!-- EDITAR: substitua pelo horário real do culto de quarta -->
+        <p class="service-card__time"><em> 20:00 Horas da noite</em></p>
+      </article>
+
+      <article class="service-card reveal" data-reveal>
+        <div class="service-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 4v6M24 38v6M4 24h6M38 24h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="12" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <span class="service-card__tag">Culto principal</span>
+        <h3>Culto de Domingo</h3>
+        <p>O grande encontro da nossa família: um tempo de adoração, louvor, comunhão entre os irmãos e
+        ministração da Palavra que edifica e transforma vidas.</p>
+        <!-- EDITAR: substitua pelo horário real do culto de domingo -->
+        <p class="service-card__time"><em>10:00 Da manhã e 19:00 Da noite</em></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ [5] CÉLULAS ============ -->
+<!-- EDITAR: cada célula tem uma linha <p class="cell-card__address"> com "Endereço em breve" — substitua pelo endereço real. -->
+<section class="section section--cells" id="celulas">
+  <div class="container">
+    <p class="eyebrow eyebrow--center reveal" data-reveal><span class="eyebrow__ring"></span>Comunhão em pequenos grupos</p>
+    <h2 class="section__title section__title--center reveal" data-reveal>Células</h2>
+    <p class="section__lead reveal" data-reveal>
+      As células são pequenos grupos que se reúnem ao longo da semana para crescer na fé, construir amizades
+      verdadeiras e cuidar uns dos outros mais de perto. É a igreja acontecendo em cada bairro, em cada casa.
+    </p>
+
+    <div class="cells__category reveal" data-reveal>
+      <h3 class="cells__category-title">Células de Família</h3>
+      <div class="cells__grid">
+        <article class="cell-card reveal" data-reveal>
+          <span class="cell-card__ring" aria-hidden="true"></span>
+          <span class="cell-card__badge">Família</span>
+          <h4>Célula Belas Artes</h4>
+          <p>Um grupo acolhedor para famílias crescerem juntas na Palavra e construírem laços verdadeiros de amizade.</p>
+          <p class="cell-card__address">Endereço em breve</p>
+        </article>
+        <article class="cell-card reveal" data-reveal>
+          <span class="cell-card__ring" aria-hidden="true"></span>
+          <span class="cell-card__badge">Família</span>
+          <h4>Célula Centro</h4>
+          <p>Uma comunidade no coração da cidade, aberta para receber famílias que buscam crescimento espiritual e comunhão.</p>
+          <p class="cell-card__address">Endereço em breve</p>
+        </article>
+        <article class="cell-card reveal" data-reveal>
+          <span class="cell-card__ring" aria-hidden="true"></span>
+          <span class="cell-card__badge">Família</span>
+          <h4>Célula Bopiranga</h4>
+          <p>Um ambiente familiar e caloroso, onde a fé é fortalecida em meio a conversas, oração e cuidado mútuo.</p>
+          <p class="cell-card__address">Endereço em breve</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="cells__category reveal" data-reveal>
+      <h3 class="cells__category-title">Células de Jovens e Adolescentes</h3>
+      <div class="cells__grid">
+        <article class="cell-card cell-card--youth reveal" data-reveal>
+          <span class="cell-card__ring" aria-hidden="true"></span>
+          <span class="cell-card__badge cell-card__badge--youth">Jovens</span>
+          <h4>Célula Savoy</h4>
+          <p>Um espaço de energia e propósito, onde jovens se conectam com Deus e uns com os outros de forma genuína.</p>
+          <p class="cell-card__address">Endereço em breve</p>
+        </article>
+        <article class="cell-card cell-card--youth reveal" data-reveal>
+          <span class="cell-card__ring" aria-hidden="true"></span>
+          <span class="cell-card__badge cell-card__badge--youth">Jovens</span>
+          <h4>Célula Belas Artes</h4>
+          <p>Encontros pensados para adolescentes e jovens crescerem na fé com liberdade, alegria e amizade.</p>
+          <p class="cell-card__address">Endereço em breve</p>
+        </article>
+        <article class="cell-card cell-card--youth reveal" data-reveal>
+          <span class="cell-card__ring" aria-hidden="true"></span>
+          <span class="cell-card__badge cell-card__badge--youth">Jovens</span>
+          <h4>Célula Bopiranga</h4>
+          <p>Um lugar seguro para jovens e adolescentes construírem sua fé e criarem amizades que duram.</p>
+          <p class="cell-card__address">Endereço em breve</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ [6] JOVENS & KIDS ============ -->
+<section class="section section--jk" id="jovens-kids">
+  <div class="container">
+    <p class="eyebrow eyebrow--center reveal" data-reveal><span class="eyebrow__ring"></span>Para cada fase da vida</p>
+    <h2 class="section__title section__title--center reveal" data-reveal>Ministério de Jovens e Kids</h2>
+
+    <div class="jk__grid">
+      <article class="jk-card reveal" data-reveal>
+        <div class="jk-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none"><path d="M28 6 8 16v8c0 12 8.4 21.6 20 26 11.6-4.4 20-14 20-26v-8L28 6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M28 20v14M21 27l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Área Jovens</h3>
+        <p>Um ministério dedicado ao crescimento espiritual dos jovens, com comunhão, discipulado, eventos e
+        experiências que fortalecem a fé e preparam para os próximos passos da vida.</p>
+      </article>
+
+      <article class="jk-card reveal" data-reveal>
+        <div class="jk-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none"><circle cx="28" cy="20" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 46c0-9 7-14 16-14s16 5 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M20 16c2-4 14-4 16 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Área Kids</h3>
+        <p>Um espaço preparado com carinho para ensinar as crianças sobre Deus de maneira segura, divertida
+        e adequada para cada idade, em um ambiente de cuidado e proteção.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ [7] YAKISSOBA ============ -->
+<section class="yakissoba" id="yakissoba">
+  <div class="yakissoba__rings" aria-hidden="true">
+    <svg viewBox="0 0 600 600"><circle cx="300" cy="300" r="260" class="ring ring--gold-soft"/></svg>
+  </div>
+  <div class="container yakissoba__inner">
+    <p class="eyebrow eyebrow--light reveal" data-reveal><span class="eyebrow__ring eyebrow__ring--light"></span>Um evento, um propósito</p>
+    <h2 class="yakissoba__title reveal" data-reveal>Yakissoba Missionário</h2>
+    <p class="yakissoba__text reveal" data-reveal>
+      Na segunda sexta-feira de cada mês, a igreja se une em torno de um propósito maior. O Yakissoba
+      Missionário é um encontro de comunhão que fortalece nossos laços como família e ajuda a arrecadar
+      recursos para apoiar ações missionárias — dentro e fora das nossas fronteiras.
+    </p>
+    <!-- EDITAR: troque href="#contato" por uma página/link dedicado quando existir -->
+    <a href="#contato" class="btn btn--outline-gold reveal" data-reveal>Saiba mais</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ [8] FOOTER ============ -->
+<footer class="footer" id="contato">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="assets/LogoMaior-removebg-preview.png" alt="CEM Church" class="footer__logo">
+      <p class="footer__name">Comunidade Evangélica Missionária</p>
+      <p class="footer__welcome">Todos são bem-vindos. Esperamos por você.</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contato</h4>
+      <!-- EDITAR: substitua os textos "em breve" e, se quiser, transforme em links (tel:, https://wa.me/, mailto:) -->
+      <ul class="footer__list">
+        <li>
+          <a href="https://www.google.com/maps/search/?api=1&query=R.+Peruíbe,+234+-+Praia+dos+Sonhos,+Itanhaém+-+SP,+11740-000" id="Mapa">
+            <img src="assets/download__3_-removebg-preview.png" alt="Localização da CEM">
+            <p>R. Peruíbe, 234</p>
+          </a>
+        </li>
+        <li>
+            <a href="https://web.whatsapp.com/48988167625" id="Whatssap">
+                <img src="assets/download-removebg-preview.png" alt="Whatssap da CEM">
+                <p>Whatssap</p>
+            </a>
+        </li>
+        <li>
+          
+          <a href="mailto:secretariacem@gmail.com" id="Email">
+            <img src="assets/images-removebg-preview.png" alt="Email da CEM">
+            <p>secretariacem@gmailcom</p>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Redes sociais</h4>
+      <!-- EDITAR: troque "em breve" pelo @ da rede e envolva com <a href="https://..."> quando os perfis existirem -->
+      <ul class="footer__list">
+        <li>
+          <a href="https://www.instagram.com/cemchurch/?hl=en" id="Instagram">
+            <img src="assets/download__2_-removebg-preview.png" alt="Instagram da Igreja CEM">
+            <p>@IgrejaCEM</p>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/IgrejaCemItanhaem/" id="Facebook">
+            <img src="assets/download__1_-removebg-preview.png" alt="Facebook da CEM">
+            <p>Cemitanhaem</p>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Navegação</h4>
+      <ul class="footer__list footer__list--links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cultos">Cultos</a></li>
+        <li><a href="#celulas">Células</a></li>
+        <li><a href="#jovens-kids">Jovens &amp; Kids</a></li>
+        <li><a href="#yakissoba">Yakissoba</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom container">
+    <p>&copy; <span id="year"></span> Comunidade Evangélica Missionária (CEM). Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
