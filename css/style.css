@@ -595,6 +595,17 @@ a:focus-visible, button:focus-visible{
 }
 
 @media (max-width: 760px){
+  
+    #Instagram, #Whatssap, #Email, #Facebook, #Mapa{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+  }
+  #Instagram, #Whatssap, #Email, #Facebook, #Mapa {
+      width: 40px;
+  }  
+  
   .navbar__nav{
     position:fixed;
     top:0; right:0;
